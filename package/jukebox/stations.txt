@@ -1,0 +1,7 @@
+# My stations — these show at the top of Local Radio and under
+# Internet Radio > My stations.
+# One per line:   Station name | stream URL
+# Tip: find a station's stream link at https://www.radio-browser.info
+#
+# Example (remove the # to use it):
+# SomaFM Groove Salad | https://ice1.somafm.com/groovesalad-128-mp3
