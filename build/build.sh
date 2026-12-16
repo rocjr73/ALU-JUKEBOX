@@ -8,7 +8,7 @@ TOP=$(cd "$(dirname "$0")/.." && pwd)
 WORK="$TOP/work"
 DIST="$TOP/dist/package"
 NODE_MAJOR=22
-IMAGE=debian:trixie-slim
+IMAGE=debian:bookworm-slim
 
 sudo rm -rf "$WORK" "$TOP/dist"
 mkdir -p "$WORK" "$DIST/content"
